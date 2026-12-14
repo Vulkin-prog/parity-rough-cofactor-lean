@@ -1,0 +1,422 @@
+\documentclass[12pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{18365A}
+\definecolor{link}{HTML}{144C66}
+\usepackage[colorlinks=true,linkcolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark,fancyhdr}
+\hypersetup{pdftitle={Three incomplete readings from a product sieve},
+ pdfauthor={OpenAI Codex (GPT-6), research note for Brice Pouly}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Three incomplete readings}
+\fancyhead[R]{\small\color{ink}An extension of Theorem 7.2}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\newtheorem*{main}{Theorem}
+
+\newcommand{\AAp}{\mathcal A}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\mA}{\mathfrak A}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\ex}[1]{\ell(#1)}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\gitbase}{https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06}
+\newcommand{\file}[1]{\href{\gitbase/RoughParity/#1.lean}{\texttt{#1}}}
+\newcommand{\files}[1]{\par\vfill\noindent{\small\color{ink}\textbf{Lean modules}\quad #1}\par}
+\newcommand{\source}{\href{https://doi.org/10.5281/zenodo.24578849}{Zenodo 24578849}}
+\newcommand{\sect}[1]{\clearpage\section{#1}}
+\DeclareMathOperator{\lcm}{lcm}
+\raggedbottom
+\linespread{1.09}\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\large\bfseries\color{ink}Three incomplete readings from a product sieve}\par
+\smallskip
+{\small A proposed extension of Theorem 7.2 in Brice Pouly's
+\emph{Parity information in a rough cofactor and exact reconstruction thresholds}
+(\source)}\par
+{\small Research note by OpenAI Codex (GPT-6) for author review}
+\end{center}
+Let $X$ be a positive integer. From a row $X<n\le 2X$ we observe the
+three labelled integers
+\[
+ D_1=S_z(n+1),\qquad D_2=S_z(3n+1),\qquad D_3=S_z(3n+2),
+ \qquad S_z(m)=\prod_{p\le z}p^{v_p(m)}.
+\]
+Here and below $p$ ranges over primes. A reading is incomplete if the
+corresponding argument has a prime factor greater than $z$.
+
+\begin{main}
+Fix $0<\theta<1/14$ and $0<\kappa<(1/\theta-14)/6$. Put
+\[
+ L=1/\theta,\quad z=X^\theta,\quad t=(L-6\kappa-14)/100,\quad
+ \sigma=\kappa+t.
+\]
+Let $E$ consist of the rows satisfying
+\begin{equation}\label{criteria}
+ \lcm(D_1,D_2,D_3)\ge X,\qquad D_iD_j\le X/z^\sigma
+ \quad(1\le i<j\le3).
+\end{equation}
+For all sufficiently large $X$ one has $|E|\gg_{\theta,\kappa} X$.
+Membership in $E$ is recognizable from the readings. On $E$ all
+three readings are incomplete and the triple determines the row
+in the full dyad. Outside at most $3X^{1-t\theta/2}$ rows of $E$,
+each of its three labelled pairs occurs at least $z^\kappa$ times
+\emph{within $E$}.
+\end{main}
+
+The source assumes $\theta\le1/120$ and $\kappa<59/5$. At $\theta=1/120$
+the new upper endpoint is $53/3$. The proof allows the positive
+proportion to be very small. The result concerns unique decoding.
+The multiplicity of each pair alone says little about the parity of
+the rows sharing it.
+
+The key is to split a smooth integer into two independent factors.
+Every prescribed congruence is imposed on their product. A large sieve
+over moduli without small prime divisors controls all these congruences,
+including the cost of one more prime. We can therefore dispense with a
+distribution theorem for smooth numbers in progressions. The margins and
+finite estimates have Lean proofs. The construction and asymptotic
+assembly are a written argument. Section~\ref{checks} states the boundary.
+
+\paragraph{A finite example.}
+For $X=4000$, $z=11$, the source gives $n=4034$ and
+$(D_1,D_2,D_3)=(15,49,8)$. Their least common multiple is
+$5880$. The three pairs occur respectively two, five and three
+times in the dyad. This checks unique recovery. In the asymptotic
+result the repeated occurrences must also belong to $E$.
+
+\files{\file{BasisData}, \file{Margins}, \file{Recognize}}
+\sect{What suffices for recovery}
+
+Equal triples imply congruence of the rows modulo $D_1,D_2,D_3$.
+Indeed $3$ is coprime to $D_2D_3$. Overlapping divisors cause no
+problem, since the two rows are congruent modulo their least common
+multiple. Distinct rows in the dyad differ by less than $X$. Also
+\eqref{criteria} forces every reading below $X$, hence below its
+argument. Both tests depend only on the readings.
+
+For $0<B\le X$ there are at most $B\max_{d\le X}\tau(d)$ ordered
+pairs of positive integers with product at most $B$, by summing
+$\tau(d)$ for $1\le d\le B$. Each pair with fewer than $z^\kappa$
+occurrences in $E$ removes at most $z^\kappa$ rows. With
+$B=X/z^\sigma$ the union bound over the three pairs costs
+\[
+ 3Xz^{-t}\max_{1\le d\le X}\tau(d)\le 3X^{1-t\theta/2}
+\]
+for large $X$, by the subpower divisor estimate. This works for
+any subset satisfying the caps. We need only prove the lower
+bound for $|E|$.
+
+\subsection*{A way to certify membership}
+
+Write $\ell(m)=\log m/\log z$ and put
+\[
+ b=\kappa+2+5t,\qquad P=2b-2t,\qquad R=(L-P)/2,\qquad w=t/4.
+\]
+We seek rows with $n+1=pAB$, where $p$ is prime,
+$|\ell(p)-P|\le w$ and $A,B$ are $z$-smooth. Since $P-w>1$,
+\[
+ D_1=AB,\qquad |\ell(D_1)-(L-P)|\le2w
+\]
+for large $X$. Mark divisors $B_2,B_3$ of $D_2,D_3$ with
+$|\ell(B_i)-b|\le w$ and $D_1,B_2,B_3$ pairwise coprime.
+Put $f=D_2/B_2$, $g=D_3/B_3$. We claim that
+\begin{equation}\label{cheap}
+ \ell(f)+\ell(g)\le 2+t
+ \quad\Longrightarrow\quad n\in E.
+\end{equation}
+Indeed $\ell(D_1 B_2 B_3)\ge L-P-2w+2(b-w)>L$, and this product
+divides the period. Each pair involving $D_1$ has exponent at most
+$L-P+2w+b+w+2+t$. The remaining pair has exponent at most
+$2(b+w)+2+t$. Both bounds are below $L-\sigma$ by substitution
+of $L=6\kappa+14+100t$. No separate large prime marks at sites two
+and three are needed.
+
+\subsection*{An instance beyond the printed range}
+
+Take $\theta=1/120$ and $\kappa=16$. Then
+$t=0.1$, $b=18.5$, $P=36.8$, $R=41.6$ and $w=0.025$.
+The certified period has exponent at least $120.1$. The largest
+upper bound for a pair exponent is $103.875$, within the cap
+$103.9$. The largest modulus exponent used below is $38.05$,
+while the two factor scales have exponents at least $41.55$.
+
+\files{\file{Decoder}, \file{Few}, \file{Recognize}, \file{Margins}, \file{AdmissibleMarks}}
+
+\sect{An estimate for any two populations}
+
+For $h,Q\ge1$ integral let $\MM$ be a set of positive integers
+$q\le Q$ having no prime divisor below $h$. Choose any reduced
+class $c_q$ modulo each $q$. For $\AAp\subset[0,U)$,
+$\BB\subset[0,V)$ finite sets of integers and $U,V$ positive integers
+write
+\[
+ N_q=\#\{(A,B)\in\AAp\times\BB:AB\equiv c_q\bmod q\},
+ \qquad W_q=|\AAp|\,|\BB|\,\varphi(q)/q^2.
+\]
+Put
+\begin{align*}
+ F(U)&=4(1+\log Q)(1+\fl{\log_2 Q})\big[U/h+Q(1+\log Q^2)\big],\\
+ S_A&=\sqrt{F(U)|\AAp|},\qquad M_A=\sqrt{1+\log Q}\,|\AAp|,
+\end{align*}
+and define $S_B,M_B$ using $V,\BB$. Then
+\begin{equation}\label{sieve}
+ \sum_{q\in\MM}|N_q-W_q|\le S_A S_B+S_A M_B+M_A S_B .
+\end{equation}
+
+To see this, let $a_r$ count elements of $\AAp$ in class $r$ modulo $q$
+and let $e(x)=\exp(2\pi i x)$. Orthogonality gives
+\[
+ \sum_{r\bmod q}(a_r-|\AAp|/q)^2
+ =\frac1q\sum_{1\le j<q}\left|\sum_{A\in\AAp}e(Aj/q)\right|^2.
+\]
+Each distinct frequency $x=j/q$ with reduced denominator $d$ has
+$h\le d\le Q$ and total weight at most $(1+\log Q)/d$.
+For points in $[0,1]$ separated in ordinary distance by $1/H$, the
+finite Fourier map on $[0,U)$ has squared norm at most
+$2[U+H(1+\log H)]$. Split at $1/2$ and bound each Gram row
+by summing the geometric series estimate $1/(2|x-x'|)$ on the
+two sides. In one dyadic denominator range with largest
+denominator $D$, use $H=D^2$ and $1/d\le 2/D$. Summing these
+bounds gives total histogram variance at most $S_A^2$.
+
+In particular, if $h$ grows as a positive power of $z$, the
+lengths are polynomial in $z$ and $Q/\min(U,V)$ decays as a
+power of $z$, then $F(U)/U$ and $F(V)/V$ both decay as powers
+of $z$. This saving is independent of the shapes of the two sets.
+
+For a reduced target the pairs $rs=c_q\bmod q$ form a matching on
+the units, of size $\varphi(q)$. Expand $a_r b_s$ on this matching
+about the two constant means. Their product gives $W_q$, and the
+squared norm of the first mean over all the matchings is bounded by
+$|\AAp|^2\sum_{q\le Q}1/q\le M_A^2$. Apply Cauchy--Schwarz to each of
+the other three terms to obtain \eqref{sieve}. No coprimality
+condition is imposed on the populations.
+
+\files{\file{LargeSieve}, \file{Farey}, \file{Scales}, \file{Aliases}, \file{Denominators}, \file{Parseval}, \file{Variance}, \file{Hyperbola}, \file{Pairs}, \file{Cauchy}, \file{Bilinear}}
+\sect{Prime bands and a supply of smooth factors}
+
+The elementary estimates used below are, for $y\ge1$,
+\begin{equation}\label{mertens}
+ \log y-3-\log2\le \sum_{p\le y}\frac{\log p}{p}
+ \le \log y+\log4,\qquad
+ \sum_{m=1}^N \log S_y(m)\le 4N\log y.
+\end{equation}
+They follow from the valuations of $N!$. For the upper prime estimate
+keep the first powers and charge one $\log p$ per prime for rounding,
+using Chebyshev's $\sum_{p\le N}\log p\le N\log4$. In the other direction
+use $v_p(N!)\le N/(p-1)$ and
+$\sum_{p\le N}(\log p)/(p(p-1))\le2$, by telescoping
+$(\log n+2)/n$ over the integers. For the last estimate sum the
+valuations at primes up to $y$, using $1/(p-1)\le2/p$ and
+$\sum_{p\le y}(\log p)/p\le2\log y$ from the first powers in
+$\fl y!$ with $\fl{N/p}\ge N/(2p)$ for $p\le N=\fl y$.
+
+For any fixed $0<u<v$, \eqref{mertens} bounds
+$\sum_{z^u<p\le z^v}1/p$ both above and away from zero as
+$X\to\infty$. It also gives, for large $z$,
+$\sum_{z^{1/32}<p\le z/2}(\log p)/p\ge(\log z)/16$.
+
+More precisely, with $K=3+\log 2+\log 4$, the reciprocal sum
+for one band is between
+\[
+ \frac{(v-u)\log z-K}{v\log z}
+ \quad\text{and}\quad
+ \frac{(v-u)\log z+K}{u\log z}.
+\]
+This allows the disjoint intervals below to be arbitrarily
+narrow, provided their endpoints are fixed before $X$ grows.
+
+Write $H_z(M)$ for the count of $z$-smooth integers in $(M,2M]$.
+For positive integers $M$ and nonnegative integers $k$ we use
+\begin{equation}\label{smooth}
+ 32\log(2M)\le k\log z \quad\Longrightarrow\quad
+ H_z(M)\ge M/k!.
+\end{equation}
+Indeed this holds when $2M\le z$. Otherwise take the prime band
+above. For $p$ there, $\fl{M/p}\ge M/(2p)$ and the integer
+$\fl{M/p}$ meets the hypothesis for $k-1$. Mark $p$ on the
+products of $p$ with the smooth integers in the shorter dyad.
+They all lie in $(M,2M]$ and each contributes total marked
+logarithm at most $\log(2M)$. Therefore
+\[
+ H_z(M)\log(2M)\ge \sum_p(\log p)H_z(\fl{M/p})
+ \ge \frac{M\log z}{32(k-1)!}.
+\]
+This proves \eqref{smooth} by induction. The Lean version works
+already for $z\ge16$, with the upper endpoint of the band reduced
+to $2\fl{z/4}$.
+
+\files{\file{Mertens}, \file{PrimeWeight}, \file{Narrow}, \file{Supply}, \file{Band}, \file{Smooth}, \file{Marks}, \file{Density}}
+\sect{Construction of the marked population}
+
+Take $p$ in $(z^{P-w},z^{P+w}]$. Choose an integer $j>b$ and
+$2j$ disjoint fixed intervals of positive length in $(0,1)$
+sufficiently close to $b/j$ that any sum of $j$ exponents from
+these intervals lies in $[b-w,b+w]$. Form $B_2$ by taking one
+prime with exponent $\ell$ in each of the first $j$ intervals
+and multiplying them. Form $B_3$ with the other $j$. Then $m=B_2B_3$
+determines both marks uniquely. The moduli are squarefree and
+coprime to $6p$ for large $X$. Similarly take $j'>R$ and $j'$
+disjoint intervals near $R/j'$ inside $(0,1)$ to form $A$ with
+$|\ell(A)-R|\le w$. These intervals may overlap the earlier ones.
+By \eqref{mertens} and unique factorization,
+\begin{equation}\label{bands}
+ \sum_p 1/p\asymp 1,\quad \sum_m 1/m\asymp 1,\quad
+ \sum_A 1/A\asymp 1 .
+\end{equation}
+All implied constants may depend on the fixed choices.
+
+Choose an integer $k>32(R+2w+1)$ and $0<\eta<1/(10k!)$.
+Partition $[z^{R-w},z^{R+w}]$ into $O(\log z)$ disjoint slices
+$[U,(1+\eta)U)$, truncating the last slice to include the upper
+endpoint. Let $\AAp_U$ contain the allowed $A$ in each slice.
+For each $p,U$ put $V=X/(pU)$, so $|\ell(V)-R|\le2w$.
+Take $\BB_{p,U}$ to be the $z$-smooth integers in
+$(\fl V,2\fl V]$ subject to
+\[
+ B>\frac{X+1}{pU},\qquad B\le\frac{2X}{p(1+\eta)U}.
+\]
+By \eqref{smooth}, there are at least $\fl V/k!$ choices
+before trimming. We lose at most $2\eta V+O(1)$, so
+$|\BB_{p,U}|\asymp V$ uniformly. Every choice yields a row
+$n=pAB-1$ in the dyad.
+
+Impose $B_2\mid 3pAB-2$ and $B_3\mid 3pAB-1$.
+The Chinese remainder theorem gives exactly one reduced class of
+$AB$ modulo $m$. Any solution supplies the required marks.
+In fact $D_1=AB$ and the class forces $(AB,m)=1$.
+The number of representations of any row is bounded by a
+constant $C_0$ independent of $X$. All chosen primes are
+above $z^\alpha$ for a fixed $\alpha>0$, and each site, of
+size at most $7X$, contains at most $(L+1)/\alpha$ such prime
+divisors for large $X$. Choosing $p,A,B_2,B_3$ determines the
+slice and the remaining factor $B$.
+
+For example, an upper bound for $C_0$ is
+$\lceil(L+1)/\alpha\rceil^{1+j'+2j}$. Products $AB$ are counted
+with their actual decompositions. The first factor may share
+primes with the second. Requiring their coprimality would change
+the population in the product estimate.
+
+\files{\file{Supply}, \file{Density} (inputs to the written construction)}
+
+\sect{Counting occurrences and charging extra primes}
+
+Before any exclusions the sum of main terms in \eqref{sieve} is
+\[
+ \mA=\sum_{p,U}|\AAp_U|\,|\BB_{p,U}|
+                \sum_m\frac{\varphi(m)}{m^2}\asymp X.
+\]
+Here $\varphi(m)/m=1+o(1)$ uniformly over the choices of the
+$2j$ primes. Use \eqref{bands}, $\sum_U|\AAp_U|/U\asymp\sum_A1/A$
+and $V=X/(pU)$. Fix $a>0$ with $\mA\ge aX$ for large $X$.
+This choice and the multiplicity bound $C_0$ precede the choice
+of the small-prime cutoff.
+
+Take $0<\delta<\min(1,\alpha,ta/(1000C_0))$, set
+$h=\fl{z^\delta}$ and $Q=\lceil z^{2(b+w)+1}\rceil$.
+The strict inequality $2(b+w)+1<R-2w$ ensures
+$Q/\min(U,V)\ll z^{-c_1}$ for some $c_1>0$.
+Apply \eqref{sieve} with integer lengths $\lceil3U\rceil,\lceil3V\rceil$.
+Since $|\AAp_U|\ll U$, $|\BB_{p,U}|\ll V$, its right side is
+$O(UV z^{-c})$ for some $c>0$ absorbing logarithms. This is
+uniform over any eligible moduli and targets. Summing over $p,U$
+costs $O(Xz^{-c}\log z)=o(X)$ by \eqref{bands}. In particular the
+number of occurrences is $\mA+o(X)$.
+
+Discard occurrences where some prime $r>z^\delta$ has square
+dividing either of the last two sites. Each condition on a row is
+a single progression modulo $r^2$ for large $X$. Even allowing every
+integer in place of the prime in the upper bound, the loss is
+\[
+ \ll C_0\sum_{z^\delta<d\le\sqrt{7X}}(X/d^2+1)=o(X).
+\]
+Call the remaining occurrences $\FF$, with $|\FF|=\mA+o(X)$.
+Here $f,g$ are as in \eqref{cheap}. Above $z^\delta$, every
+prime contributing to $f$ or $g$ occurs just once and lies
+outside $m$ since the two later sites are consecutive.
+
+For one site and one such additional prime $r\le z$, impose the
+extra divisibility. This prescribes a reduced class modulo
+$q=mr\le Q$. For fixed $p,U$ a modulus occurs at most $2j+1$
+times, since the choice of $r$ among its prime divisors determines
+$m$ and hence the site marks. Group by the rank of $r$ among those
+divisors and apply \eqref{sieve} to each group. Weighting the
+errors by $\ell(r)\le1$ costs only $o(X)$ in total.
+The upper bound uses the population before exclusions, which
+can only increase the charge.
+
+Explicitly, the extra class is $3pAB\equiv2\bmod r$ or
+$3pAB\equiv1\bmod r$. Since $r>z^\delta>3$ for large $X$ and
+$p>z$, both are reduced and compatible with the congruence
+modulo $m$. The rank partition can be chosen separately for
+each site and each rectangle.
+
+\files{\file{Bilinear} (the uniform finite estimate for each group)}
+\sect{Residual cost and scope of verification}\label{checks}
+
+For a fixed $p,U$ the main term at $mr$ satisfies
+$W_{mr}=W_m(r-1)/r^2\le W_m/r$. Sum over the original choices
+of $m,r$ exactly once. The factor $2j+1$ applies only to the
+error bound. For each of the two sites the large-prime charge
+is at most
+\[
+ \mA\sum_{r\le z}\frac{\log r}{r\log z}+o(X)
+ \le \mA(1+\log4/\log z)+o(X),
+\]
+where $r$ runs over primes. For the primes up to $z^\delta$,
+use the whole dyad, including all prime powers. By injectivity
+at each site and \eqref{mertens}, the total charge at both sites is
+\[
+ \le \frac{2C_0}{\log z}\sum_{m\le7X}\log S_{z^\delta}(m)
+ \le 56 C_0 X\delta.
+\]
+Thus $\sum_{\FF}(\ell(f)+\ell(g))\le(2+t/2)|\FF|$ for large $X$.
+By nonnegativity at least $\frac{t}{2(2+t)}|\FF|$ occurrences
+meet \eqref{cheap}. Applying the multiplicity bound,
+\[
+ |E|\ge \frac{t|\FF|}{2(2+t)C_0}\gg_{\theta,\kappa} X.
+\]
+This completes the argument. The small-prime cutoff can be
+chosen last because neither $a$ nor $C_0$ depends on it.
+
+\subsection*{Which steps have been checked in Lean}
+
+The module links point to the following fixed revision, built with
+Lean v4.37.0-rc2 and Mathlib.
+\begin{center}\small
+\href{https://github.com/Vulkin-prog/parity-rough-cofactor-lean/tree/e4c6e118abb24cae30cfdd36754968344dd18f06}{\texttt{e4c6e118abb24cae30cfdd36754968344dd18f06}}
+\end{center}
+The \href{\gitbase/Challenge.lean}{independent statements} use the
+definitions in \file{BasisData}, repeated in that statement file.
+The \href{\gitbase/Solution.lean}{solution} proves, among others,
+\texttt{exact\_triple}, \texttt{pair\_ambiguity}, \texttt{product\_sieve},
+\texttt{mertens\_effective}, \texttt{smooth\_density}, \texttt{margins},
+\texttt{marked\_accepted} and \texttt{extract\_rows}.
+These statements include the indicated finite hypotheses on marked
+occurrences. The construction of all the rectangles, its CRT
+specialization, the uniform multiplicity bound, the organization of
+extra primes and the summation of the error terms have been argued
+here on paper. The full lower-density assertion still requires
+those steps in Lean. No external distribution estimate for smooth
+numbers is a hypothesis of the formal product sieve.
+
+\files{\file{Supply}, \file{Bilinear}, \file{AdmissibleMarks}, \file{Extraction}}
+\end{document}

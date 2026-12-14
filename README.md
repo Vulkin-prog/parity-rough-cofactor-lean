@@ -4,6 +4,8 @@ Lean 4 formalization of [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.2
 
 [Recovery from products](docs/products.md) proves both parts of Theorem 6.1 and removes all logarithms from the collision bound in Lemma 6.1. It also treats moving reflection centres. [Decision coefficients and smooth neighbours](docs/decisions.md) gives a joint finite error for the four model decisions and the necessity implication of Theorem 7.1.
 
+[Three incomplete readings from a product sieve](docs/incomplete-readings.pdf) ([TeX](docs/incomplete-readings.tex)) gives a proposed extension of Theorem 7.2. The note separates the Lean lemmas from the remaining written argument.
+
 [Findings](docs/findings.md) tracks the 14 printed results, proposed improvements and outstanding inputs. [Source index](docs/concordance.md) locates each statement in the PDF and TeX. The remaining work includes the signed sieve, the arithmetic cell laws and the sufficiency implication of the neighbouring-observation threshold.
 
 ## Verification

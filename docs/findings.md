@@ -19,7 +19,7 @@ Brice Pouly, [Parity information in a rough cofactor and exact reconstruction th
 | Lemma 6.1 | Stronger estimate $O_P(Y^2)$ for the number of ordered pairs, valid for every nonnegative integer cap. No logarithmic loss or smoothness condition on the factorization. |
 | Theorem 7.1 | The necessary condition is proved, including arbitrary signs and oscillating cutoffs. The proof uses a dyadic smooth-count lower bound with explicit constant. Sufficiency needs cancellation on all exact-valuation cells. |
 | Lemma 7.1 | No divisor-weighted Bombieri–Vinogradov estimate for Liouville is assumed or proved. This input and its use in sufficiency remain open here. |
-| Theorem 7.2 | Exact reconstruction, recognition, pair ambiguity, elementary smooth and prime supplies, finite product sieve, parameter margins and extraction proved. The count of marked configurations and its asymptotic assembly are still handwritten. |
+| Theorem 7.2 | Exact reconstruction, recognition, pair ambiguity, elementary smooth and prime supplies, finite product sieve, parameter margins and extraction proved. The [count of marked configurations and its asymptotic assembly](incomplete-readings.pdf) are still handwritten. |
 | Section 8 | [Transfer](../RoughParity/Sampling.lean) holds for every finite measure given integrability and the predictor itself. The prime mark law and quartic sign decomposition are proved. [Prediction](../RoughParity/FullSign.lean) from the unlabelled quartic product holds for any row signs at every logarithmic rate. Repeated draws can be included in the ambient space. The construction of a full sampling kernel is separate. |
 
 ## Changes proposed for a revision

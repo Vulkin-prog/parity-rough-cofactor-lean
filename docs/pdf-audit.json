@@ -1,0 +1,82 @@
+{
+  "article": "docs/incomplete-readings.pdf",
+  "pdf_sha256": "97b7d3e54fa8d912c56d9c5480d2b779893fe7effe99db678465fc45826ebf98",
+  "tex_sha256": "84e57e263c94847bce4e187a135988278e28a05b583d41763f11bbafd29ca36e",
+  "lean_revision": "e4c6e118abb24cae30cfdd36754968344dd18f06",
+  "pages": 7,
+  "bookmarks": 6,
+  "internal_page_links": 15,
+  "external_destinations": [
+    "https://doi.org/10.5281/zenodo.24578849",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/Challenge.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/AdmissibleMarks.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Aliases.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Band.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/BasisData.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Bilinear.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Cauchy.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Decoder.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Denominators.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Density.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Extraction.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Farey.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Few.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Hyperbola.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/LargeSieve.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Margins.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Marks.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Mertens.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Narrow.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Pairs.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Parseval.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/PrimeWeight.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Recognize.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Scales.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Smooth.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Supply.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/RoughParity/Variance.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/e4c6e118abb24cae30cfdd36754968344dd18f06/Solution.lean",
+    "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/tree/e4c6e118abb24cae30cfdd36754968344dd18f06"
+  ],
+  "link_check": "The embedded PDF annotations and internal page targets were inspected. The list records destinations, including links whose remote text was inaccessible.",
+  "warnings": [],
+  "words_outside_page": [],
+  "inline_references": 0,
+  "page_details": [
+    {
+      "page": 1,
+      "words": 393,
+      "link_annotations": 5
+    },
+    {
+      "page": 2,
+      "words": 421,
+      "link_annotations": 6
+    },
+    {
+      "page": 3,
+      "words": 404,
+      "link_annotations": 12
+    },
+    {
+      "page": 4,
+      "words": 365,
+      "link_annotations": 10
+    },
+    {
+      "page": 5,
+      "words": 427,
+      "link_annotations": 4
+    },
+    {
+      "page": 6,
+      "words": 433,
+      "link_annotations": 7
+    },
+    {
+      "page": 7,
+      "words": 297,
+      "link_annotations": 10
+    }
+  ]
+}
