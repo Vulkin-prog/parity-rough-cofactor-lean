@@ -1,0 +1,3805 @@
+{
+  "PaperP1.DivisorSubpolynomial.binary_log_le_polynomial_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.card_divisors_le_rpow_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.card_divisors_pow_le_log_power_mul_self": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.card_divisors_pow_le_polynomial_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.card_small_primeFactors_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.divisor_log_factor_le_scale_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.factorization_le_binary_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.DivisorSubpolynomial.local_divisor_pow_le_prime_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.exp_sqrt_of_le_log_pow_le_nat_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.le_exp_two_mul_sqrt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.linear_log_add_one_le_exp_sqrt_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.linear_log_add_one_pow_le_nat_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.mul_pow_le_nat_of_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.pow_le_nat_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.two_pow_log_div_loglog_pow_le_nat_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_const_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_exp_sqrt_of_le_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_linear_log_add_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_two_pow_log_div_loglog": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.ExpSqrtLog.uniformSubpolynomialOn_weighted_defect_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.HostRealPowers.le_rpow_div_of_pow_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/RealPowerRoot.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.LogarithmicWordPowers.length_pow_uniformSubpolynomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/LogarithmicWordPowers.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.LogarithmicWordPowers.polynomial_factor_le_rpow_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/LogarithmicWordPowers.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.LogarithmicWordPowers.polynomial_factor_uniformSubpolynomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/LogarithmicWordPowers.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.LogarithmicWordPowers.two_pow_div_le_word_rpow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/LogarithmicWordPowers.lean",
+    "kind": "theorem"
+  },
+  "PaperP1.UniformBigOOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "kind": "def"
+  },
+  "PaperP1.UniformLittleOOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "kind": "def"
+  },
+  "PaperP1.UniformRateOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "kind": "def"
+  },
+  "PaperP1.UniformSubpolynomialOn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "kind": "def"
+  },
+  "PaperP1.uniformLittleOOn_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Lsign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.Results.additional_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.affine_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.affine_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.automatic_incomplete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.average_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.band_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.bias_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.choose_slack": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.correction_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.count_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.curve_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.decision_coefficients": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.determinant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.draw_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.duality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.euler_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.euler_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.exact_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.extract_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.full_neighbour": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.hits_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.integer_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.integer_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.large_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.liouville_necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.log_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.margins": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.mark_exponents": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.marked_accepted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.mertens_effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.midpoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.mirror_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.moment_rec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.moment_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.mono_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.observation_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.ordered_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.pair_ambiguity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.parseval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.parts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.positive_reading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.power_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.prediction_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.product_predicts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.product_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.quadratic_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.quartic_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.quartic_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.rational_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.reciprocal_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.recognizable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.reflect_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.residue_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.rough_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.sign_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.sign_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.small_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.small_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.smooth_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.step_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.tail_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.uniform_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.uniform_reflected_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.Results.weighted_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.accepted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.accurate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.additional_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bilinear.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.admissible_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.aff": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.affine_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/TwoForms.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.affine_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Affine.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.affine_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Affine.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.affine_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/TwoForms.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.affine_shape": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/TwoForms.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.affine_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Affine.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.ambiguous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.attained": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Duality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.automatic_incomplete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Margins.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.average_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Denominators.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.badPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.bad_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Recognize.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.band_spec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Smooth.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.band_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Band.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.baseline": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.baseline_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bilinear.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.best": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.bias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.bias_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bias.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.bias_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bias.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.bias_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bias.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.block": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.bucket": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.bucket_le": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/Packing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.bucket_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Packing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.budget_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Tail.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.budget_union": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Tail.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.by_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.cap_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Projection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.cap_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectedResult.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.cap_saving": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectedResult.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.char_ortho": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Orthogonality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.char_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Orthogonality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.character": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.choose_slack": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Margins.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.chord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.code": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.code_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Collisions.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.coeff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.coefficient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.collect_frequencies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Denominators.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.collision_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Collisions.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.compare_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Norm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.correction_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Corrections.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_cases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_fibres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_nonempty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Counting.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.count_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectedNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.criteria": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.cross_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Farey.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.curve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.curve_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Hyperbola.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.curve_spec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Hyperbola.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.decideSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.decision_coefficients": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decisions.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.denominator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Aliases.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.detSq": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.determinant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Square.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.diagonal_entry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.divisibility": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Norm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.divisor_clusters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Determinants.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.divisor_congruence": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.draw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.draw_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Sampling.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.dual_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/AnalysisBound.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.duality": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Duality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.dyad_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.energy_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Farey.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.entry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.entry_repr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.entry_symm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Matrix.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.erased": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.errorAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.euler_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Majorant.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.euler_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Majorant.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.evenReturn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.eventual_admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.exact_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Narrow.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.expected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.exponent_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/AdmissibleMarks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.exponential_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Majorant.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.extract_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Extraction.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.factorCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.factorial_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.factorial_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Band.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.few": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.few_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Few.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.finite_cs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cauchy.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.firstTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.first_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Hyperbola.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.first_payoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reading.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.first_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Mertens.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.flag": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.flag_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parseval.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.four_projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Products.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.frequencies": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.from_pair_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/AdmissibleMarks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.full_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Smooth.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.full_neighbour": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reading.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.full_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Smooth.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.gammaX": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.gamma_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.gap_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Corrections.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.gap_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Corrections.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.gap_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Corrections.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.geometric_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.halfSpaced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.half_factorial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Band.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.half_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Marks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.half_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LargeSieve.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.hist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.hist_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parseval.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.hist_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parseval.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.hits_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Pairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.incomplete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.int_coprime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LocalNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.integer_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decisions.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.integer_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Spacing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.large_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LargeSieve.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.level": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.level_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/UniformMirror.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.level_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Norm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.liouville_necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Necessary.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.local_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Majorant.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.local_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Euler.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.logBlock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.logBlock_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.log_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Mertens.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.log_prime_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Mertens.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.log_prime_sum_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Mertens.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.log_small_factorial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Supply.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.log_small_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Products.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.loss_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/UniformMirror.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.margins": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Margins.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mark_exponents": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Margins.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.marked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.marked_accepted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/AdmissibleMarks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.marked_injection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Smooth.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.marks_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Density.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.marks_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Marks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.matrix_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Matrix.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.maxTau": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.mean_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cauchy.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mertens_effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Narrow.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.mid_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bias.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mid_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Midpoint.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.midpoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Midpoint.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.mirror_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectedResult.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.moduli": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.moment_rec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Moment.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.moment_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Euler.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.monoGain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.mono_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/FourScores.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.mono_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/FourScores.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.multiples_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Aliases.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Necessary.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.normK": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.norm_height": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectPairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.norm_spacing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Norm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.not_parallel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Square.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.observation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.observation_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.one_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LocalNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.one_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Scales.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.optimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Duality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.ordered_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/FourScores.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.pair12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.pair13": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.pair23": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.pair_alphabet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Few.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.pair_ambiguity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Recognize.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.parseval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parseval.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.parts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.period": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.positive_reading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Necessary.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.potential": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.power_ceiling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Band.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.power_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Necessary.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.power_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Supply.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.prediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.prediction_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reading.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.primePower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.prime_clusters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Determinants.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.prime_log_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Marks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.primitive_x": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LocalNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.primitive_y": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LocalNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.product_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Cauchy.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.product_predicts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/FullSign.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.product_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Bilinear.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.projected_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Pairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Projection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.quadratic_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Collisions.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.quartic": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.quartic_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Quartic.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.quartic_reconstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Quartic.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.quartic_shape": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Quartic.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.radius": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.radius_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.radius_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rational_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Aliases.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rational_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Farey.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.readers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.reciprocal_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Supply.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.recognizable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Recognize.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.recovery_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/FullSign.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflectPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.reflect_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectCount.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflected": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.reflected_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectPairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflected_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflected_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflected_rel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/ReflectPairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflection_equal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.reflection_id": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reflection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rel": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.rel_flip": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "RoughParity/Packing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rel_y": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Packing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.remainder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.residue_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Variance.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.return_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.return_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.return_telescopes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.revealed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.revealed_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Reading.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.root2": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.root4": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.rough_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rough_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.scaleCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.scale_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Scales.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.schur": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Matrix.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.score_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Duality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.second_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Hyperbola.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.separated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Square.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.separated_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Packing.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.shortPair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.shorter_length": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Marks.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.side": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.sides": {
+    "axioms": [],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.sieve_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LargeSieve.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.signGain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.sign_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Necessary.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.sign_gain_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.sign_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Sampling.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.sign_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Returns.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.signed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.sitePower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.site_congruence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Decoder.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.slot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.slot_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Frequencies.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.slot_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Frequencies.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.slot_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Frequencies.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.slot_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LargeSieve.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.small_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Supply.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.small_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Parts.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.smooth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.smooth_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Density.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.splitPower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.spread": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.squareData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.step_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.sum_multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Moment.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.tail_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Tail.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.tail_complement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Products.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.tau_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/UniformMirror.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.tilt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.tilt_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Euler.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.tilt_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Moment.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.total_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Duality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Sampling.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.two_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/LocalNorm.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.two_projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Products.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.under_cap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Projection.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.uniform_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Majorant.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.uniform_reflected_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/UniformMirror.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.unresolved": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.varianceCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.variance_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Variance.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.variance_fourier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Variance.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.variance_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Pairs.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.wave": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.wave_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.wave_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Kernel.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.wave_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Orthogonality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.wave_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Orthogonality.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/BasisData.lean",
+    "kind": "def"
+  },
+  "RoughParity.weight_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Narrow.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.weight_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Narrow.lean",
+    "kind": "theorem"
+  },
+  "RoughParity.weighted_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "RoughParity/Scales.lean",
+    "kind": "theorem"
+  }
+}

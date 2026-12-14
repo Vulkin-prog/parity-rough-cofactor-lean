@@ -1,0 +1,32 @@
+{
+  "PaperP1.Arithmetic.DivisorSubpolynomial": {
+    "file": "RoughParity/P1/Arithmetic/DivisorSubpolynomial.lean",
+    "git_blob": "fbed2695e6dc1a9cda96aaefd416273393c8bf69",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/paper-p1-lean/blob/67f875699ea5bb249823294259d81bddda0f16c8/PaperP1/Arithmetic/DivisorSubpolynomial.lean"
+  },
+  "PaperP1.Asymptotics.ExpSqrtLog": {
+    "file": "RoughParity/P1/Asymptotics/ExpSqrtLog.lean",
+    "git_blob": "234a4ea6356023dcf3802088df85096c57f9ac4d",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/paper-p1-lean/blob/67f875699ea5bb249823294259d81bddda0f16c8/PaperP1/Asymptotics/ExpSqrtLog.lean"
+  },
+  "PaperP1.Asymptotics.LogarithmicWordPowers": {
+    "file": "RoughParity/P1/Asymptotics/LogarithmicWordPowers.lean",
+    "git_blob": "9d967a23169f4fe22ae80c65bca479f7eaec48e5",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/paper-p1-lean/blob/67f875699ea5bb249823294259d81bddda0f16c8/PaperP1/Asymptotics/LogarithmicWordPowers.lean"
+  },
+  "PaperP1.Asymptotics.RealPowerRoot": {
+    "file": "RoughParity/P1/Asymptotics/RealPowerRoot.lean",
+    "git_blob": "1a5bdb6b27f860e06dc3d58bdf2746c83c31081b",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/paper-p1-lean/blob/67f875699ea5bb249823294259d81bddda0f16c8/PaperP1/Asymptotics/RealPowerRoot.lean"
+  },
+  "PaperP1.Asymptotics.Uniform": {
+    "file": "RoughParity/P1/Asymptotics/Uniform.lean",
+    "git_blob": "9988f1b3da97904e01aec1c522d06973d43e5c39",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/paper-p1-lean/blob/67f875699ea5bb249823294259d81bddda0f16c8/PaperP1/Asymptotics/Uniform.lean"
+  }
+}

@@ -1,0 +1,25 @@
+Parity information in a rough cofactor and exact reconstruction thresholds
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578849
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+This repository contains modules adapted from
+https://github.com/Vulkin-prog/paper-p1-lean
+commit 67f875699ea5bb249823294259d81bddda0f16c8, by Brice Pouly, Apache-2.0.
+The exact upstream paths and Git blob identifiers are in docs/p1-port.json.
+Each header identifies its origin and local imports have been relocated.
+In ExpSqrtLog.lean the deprecated Real.exp_nat_mul calls use
+Real.exp_natCast_mul and the explicit arguments are adapted for Lean 4.37.
+Existing upstream acknowledgements are retained in the source files.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+Namespace and imports changed. See docs/reuse.json for all 3 files.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/1cf908182fd8483026562e02e13925dc1368c213
+Namespace and imports changed. See docs/reuse.json for all 1 files.
+
+The software in this repository is distributed under Apache-2.0.

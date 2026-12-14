@@ -1,0 +1,20 @@
+{
+  "verify_finite": {
+    "source_sha256": "5405f4746f5f46be25240011a544bc79a2a4e6bb6b904d4fdb125b141b79d9a2",
+    "reference_sha256": "24471d7c896fdc916eb9130eb11f74dac0ff5612fa0572be6bfb6113f54485ee",
+    "output_sha256": "24471d7c896fdc916eb9130eb11f74dac0ff5612fa0572be6bfb6113f54485ee",
+    "original_environment": null,
+    "environment": null,
+    "all_results_equal_excluding_environment": true,
+    "identical_bytes": true
+  },
+  "verify_lists": {
+    "source_sha256": "ce7c075f311a27c3bc1865fee21b0f420fb281fc4e395d2bed372d3c7175d013",
+    "reference_sha256": "343dc9525b38e760b3a8fce5989d2d482ccb0fb3735d9c722f55fce425457c8a",
+    "output_sha256": "343dc9525b38e760b3a8fce5989d2d482ccb0fb3735d9c722f55fce425457c8a",
+    "original_environment": null,
+    "environment": null,
+    "all_results_equal_excluding_environment": true,
+    "identical_bytes": true
+  }
+}

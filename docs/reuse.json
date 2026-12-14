@@ -1,0 +1,22 @@
+{
+  "RoughParity/Counting.lean": {
+    "git_blob": "5b2392928f945a7040d3c9905ddc757674394433",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/Counting.lean"
+  },
+  "RoughParity/Determinants.lean": {
+    "git_blob": "e864bf62d43e8c200bb355208a334d45a422107d",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/Determinants.lean"
+  },
+  "RoughParity/LocalNorm.lean": {
+    "git_blob": "74e9b1b46516a50b6ce1a6967706c129b2dac386",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/LocalNorm.lean"
+  },
+  "RoughParity/Mertens.lean": {
+    "git_blob": "636bb3eb653fa6ee2dfcf1df7853bb5857af2d4d",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/blob/1cf908182fd8483026562e02e13925dc1368c213/ShiftedCofactor/Mertens.lean"
+  }
+}

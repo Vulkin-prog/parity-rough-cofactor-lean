@@ -1,0 +1,21 @@
+{
+  "hyperbolas": {
+    "targets": 3004
+  },
+  "margins": {
+    "at_L_120": "53/3",
+    "endpoints": 448,
+    "source_bound": "59/5"
+  },
+  "pack": {
+    "experiments": 360,
+    "first_only_below_cap_X": 28,
+    "ordered_collisions": 22347012
+  },
+  "readings": {
+    "all_products_below_X_and_period": 4113,
+    "all_three_pairs_repeated_within_that_set": 14,
+    "period_at_least_X": 18558,
+    "rows": 202458
+  }
+}

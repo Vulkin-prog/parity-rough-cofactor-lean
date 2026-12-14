@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Parity Information in a Rough Cofactor
+  description: Product reconstruction at all logarithmic rates, smooth neighbours, model decision coefficients,
+    a product large sieve and arithmetic criteria for three readings.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+sources:
+- title: Parity information in a rough cofactor and exact reconstruction thresholds
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578849
+  type: paper
+  relationship: formalizes
+  location: Theorem 1.1 and Corollary 1.2, Theorem 3.2, Theorem and Lemma 6.1, Theorems 7.1 and 7.2,
+    Section 8.
+  note: Partial. Includes the full product reconstruction theorem and the necessity implication of the
+    subpolynomial cutoff criterion.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Check reconstruction arguments, quantify model coefficients and investigate possible
+      improvements to incomplete readings.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The product estimates use the original unlabelled rough part. Reflected observations are tested
+    up to interchange. The density proof for three individually incomplete readings still has handwritten
+    steps.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - For positive quadratic discriminant the ordered collision count loses no logarithm.
+  - The sign prediction bound after quartic recovery is uniform over sequences of signs.
+  - The model calculation gives an explicit common error for four corrections. The comparison with the
+    signed arithmetic cells remains open in this project.
+  - The necessary cutoff criterion uses a factorial lower bound for smooth neighbours. The converse and
+    the weighted progression estimate remain to be formalized.
+  - The formal results for Theorem 7.2 include a large sieve, geometric margins, recognition, extraction
+    and pair ambiguity. The asymptotic assembly is separate.
+  - The transfer inequality is stated for an arbitrary finite measure and a chosen test function.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/paper-p1-lean/tree/67f875699ea5bb249823294259d81bddda0f16c8
+  relationship: adapts
+  note: See docs/p1-port.json for the complete list of modules and their original Git blob identifiers.
+- id: https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+  relationship: adapts
+  note: 3 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/1cf908182fd8483026562e02e13925dc1368c213
+  relationship: adapts
+  note: 1 modules adapted. See docs/reuse.json for the precise file-level provenance.
