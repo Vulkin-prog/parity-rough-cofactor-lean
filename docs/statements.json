@@ -1,0 +1,228 @@
+[
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/01_introduction.tex",
+    "start": 62,
+    "end": 77,
+    "labels": [
+      "thm:transition",
+      "eq:transition"
+    ],
+    "caption": "Prediction and reconstruction",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "5aca5c25e95c5584b324a4a9c771ce210acd6ab04bb35d4eef04b4fbdbdafb3e"
+  },
+  {
+    "env": "corollary",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/01_introduction.tex",
+    "start": 90,
+    "end": 106,
+    "labels": [
+      "cor:constants"
+    ],
+    "caption": "The cofactor alone",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 2,
+    "number": "Corollary 1.2",
+    "sha256": "a7e8e3f53c78608512954ef7ea690202978b3139021747fc19daf801de261f52"
+  },
+  {
+    "env": "lemma",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/02_transition.tex",
+    "start": 66,
+    "end": 97,
+    "labels": [
+      "lem:transfer",
+      "eq:aggregate"
+    ],
+    "caption": "Aggregate comparison with the local model",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 4,
+    "number": "Lemma 2.1",
+    "sha256": "84d162d0bf56386e9c842b966576913ad3ab2d824bfb17e2f6e85bbb8fb56478"
+  },
+  {
+    "env": "lemma",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/02_transition.tex",
+    "start": 182,
+    "end": 193,
+    "labels": [
+      "lem:dispersion"
+    ],
+    "caption": "Dispersion on one band",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 6,
+    "number": "Lemma 2.2",
+    "sha256": "4afc9f0711f94fdffc0f9f060186225d647d5a7a5af2951970f25ceb90cc04c6"
+  },
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/03_cells.tex",
+    "start": 26,
+    "end": 41,
+    "labels": [
+      "thm:cells",
+      "eq:cellrough",
+      "eq:cellprime",
+      "eq:cellLambda"
+    ],
+    "caption": "First-order signed cell law",
+    "refs": [
+      "eq:score",
+      "eq:cellLambda"
+    ],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 8,
+    "number": "Theorem 3.1",
+    "sha256": "d6a978d264a361832b13c6a663c45ef318f2dd22ccd28d2b85fd542fd02bffee"
+  },
+  {
+    "env": "lemma",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/03_cells.tex",
+    "start": 70,
+    "end": 89,
+    "labels": [
+      "lem:lists"
+    ],
+    "caption": "Comparison for lists with a prescribed least member",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 9,
+    "number": "Lemma 3.1",
+    "sha256": "99cd5db7197b95f98116ab14721d01a30baaeafc9df2e262bc3531fb6a8cdc86"
+  },
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/03_cells.tex",
+    "start": 304,
+    "end": 327,
+    "labels": [
+      "thm:wider"
+    ],
+    "caption": "Decision corrections",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 12,
+    "number": "Theorem 3.2",
+    "sha256": "e063550ffa1d73f09ccf3a12603f08eab7b02aab72d473265112a8a377fc87c3"
+  },
+  {
+    "env": "proposition",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/04_signs.tex",
+    "start": 12,
+    "end": 24,
+    "labels": [
+      "prop:signs",
+      "eq:negativeprimes"
+    ],
+    "caption": "",
+    "refs": [
+      "thm:transition",
+      "thm:cells"
+    ],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 13,
+    "number": "Proposition 4.1",
+    "sha256": "7249a796b1a05b4e4cc94bf9cf987070062c9755d35c992832c812d3ce3e5610"
+  },
+  {
+    "env": "proposition",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/05_residues.tex",
+    "start": 8,
+    "end": 13,
+    "labels": [
+      "prop:residues"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 14,
+    "number": "Proposition 5.1",
+    "sha256": "253ee4b88c4c92d13a022da79089e9ef8c59758ebea41a766d79c09506bb8b45"
+  },
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/06_products.tex",
+    "start": 13,
+    "end": 19,
+    "labels": [
+      "thm:products"
+    ],
+    "caption": "Reconstruction from products",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 15,
+    "number": "Theorem 6.1",
+    "sha256": "813352f951ddf65d41662f87706482292a6b4f54274aeadfb5d1317103b6c1dd"
+  },
+  {
+    "env": "lemma",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/06_products.tex",
+    "start": 79,
+    "end": 91,
+    "labels": [
+      "lem:pellcount",
+      "eq:pellcount"
+    ],
+    "caption": "Collision count with a bound on the removed factor",
+    "refs": [
+      "thm:products"
+    ],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 16,
+    "number": "Lemma 6.1",
+    "sha256": "4b1911c522fedf4eed48100b9bcb78493beb77372ba4e98f93a95f6a7a47f985"
+  },
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/07_neighbours.tex",
+    "start": 10,
+    "end": 21,
+    "labels": [
+      "thm:neighbourthreshold"
+    ],
+    "caption": "The subpolynomial cutoff",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 17,
+    "number": "Theorem 7.1",
+    "sha256": "067a2a0107aa56ba9138f89dadb7edc76d383b571a3acf8986d873401fb1452a"
+  },
+  {
+    "env": "lemma",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/07_neighbours.tex",
+    "start": 28,
+    "end": 39,
+    "labels": [
+      "lem:liouvilleBV",
+      "eq:weightedBV"
+    ],
+    "caption": "Liouville in progressions with divisor weights",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 18,
+    "number": "Lemma 7.1",
+    "sha256": "da396e677f071f4aaad6048369e77a5aaeea88e85002a5258d6ceda7d76e607e"
+  },
+  {
+    "env": "theorem",
+    "source": "Parity_Information_in_a_Rough_Cofactor_sources/sections/07_neighbours.tex",
+    "start": 167,
+    "end": 175,
+    "labels": [
+      "thm:threeincomplete"
+    ],
+    "caption": "Three incomplete readings",
+    "refs": [],
+    "pdf": "Parity_Information_in_a_Rough_Cofactor.pdf",
+    "page": 19,
+    "number": "Theorem 7.2",
+    "sha256": "e9c00f110a82f9ce1df932366f1ed3e8ddd07db71dfc97f77e2b6b29b33aa346"
+  }
+]

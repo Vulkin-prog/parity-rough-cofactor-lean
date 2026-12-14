@@ -1,0 +1,25 @@
+{
+  "id": 24578849,
+  "title": "Parity information in a rough cofactor and exact reconstruction thresholds",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578849",
+  "conceptdoi": "10.5281/zenodo.24578848",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Parity_Information_in_a_Rough_Cofactor.pdf",
+      "url": "https://zenodo.org/api/records/24578849/files/Parity_Information_in_a_Rough_Cofactor.pdf/content",
+      "size": 638437,
+      "checksum": "md5:f0d5ca1d6b0a8c0df799a78de0ce552e",
+      "sha256": "32e264c13b2e740d72d337bb1ce4b861779cd4100683cb26c1757759cefe1787"
+    },
+    {
+      "filename": "Parity_Information_in_a_Rough_Cofactor_LaTeX.zip",
+      "url": "https://zenodo.org/api/records/24578849/files/Parity_Information_in_a_Rough_Cofactor_LaTeX.zip/content",
+      "size": 56214,
+      "checksum": "md5:a450399354f891a759c069e7000a84f6",
+      "sha256": "dfebf0b331fb1d15b565fadb622949e2550df890f43491fe0d5c42776764a098"
+    }
+  ]
+}
